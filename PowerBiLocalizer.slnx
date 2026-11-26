@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PowerBiLocalizer.Api/PowerBiLocalizer.Api.csproj" />
+    <Project Path="src/PowerBiLocalizer.Core/PowerBiLocalizer.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PowerBiLocalizer.Tests/PowerBiLocalizer.Tests.csproj" />
+  </Folder>
+</Solution>
